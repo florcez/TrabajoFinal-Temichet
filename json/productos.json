@@ -1,0 +1,74 @@
+[{
+    "nombre": "Hayakawa",
+    "precio": 16000,
+    "stock": 3,
+    "carrito": 0,
+    "descripcion": "Aki Hayakawa es un personaje del manga y anime Chainsaw Man. Mide aproximadamente 10cm"
+},
+{
+    "nombre": "Headcrab",
+    "precio": 20000,
+    "stock": 2,
+    "carrito": 0,
+    "descripcion": "Headcrab es un enemigo de Half Life. Mide aproximadamente 15cm de ancho"
+},
+{
+    "nombre": "Rei Chiquita",
+    "precio": 15000,
+    "stock": 10,
+    "carrito": 0,
+    "descripcion": "Rei Chiquita es un peluche basado en el anime el personaje Rei Ayagami del anime Evangelion. Mide aproximadamente 10cm"
+},
+{
+    "nombre": "Mr Tenna",
+    "precio": 46000,
+    "stock": 9,
+    "carrito": 0,
+    "descripcion": "Mr Tenna es un personaje del juego Deltarune. Mide aproximadamente 20cm"
+
+},
+{
+    "nombre": "Ralsei",
+    "precio": 18000,
+    "stock": 6,
+    "carrito": 0,
+    "descripcion": "Railse es un personaje protagónico de Deltarune. Mide aproximadamente 12cm"
+},
+{
+    "nombre": "Tortuga Marina",
+    "precio": 14000,
+    "stock": 8,
+    "carrito": 0,
+    "descripcion": "Una tierna Tortuga Marina de aproximadamente 10cm"
+},
+{
+    "nombre": "Conejo",
+    "precio": 19000,
+    "stock": 10,
+    "carrito": 0,
+    "descripcion": "Un tierno conejo con un enterizo lila. Mide aproximadamente 15cm"
+},
+{
+    "nombre": "BAMGEUT",
+    "precio": 24000,
+    "stock": 2,
+    "carrito": 0,
+    "descripcion": "BAMGEUT es el personaje representativo de Beomgyu, miembro del grupo TXT. Mide aproximadamente 15cm"
+},
+{
+    "nombre": "Colgador Rana",
+    "precio": 16000,
+    "stock": 4,
+    "carrito": 0,
+    "descripcion": "Un colgador de rana para que tus viajes sean más divertidos"
+
+},
+{
+    "nombre": "Perro Salchicha",
+    "precio": 20000,
+    "stock": 10,
+    "carrito": 0,
+    "descripcion": "Un tierno perro salchicha para quienes tengan tengan a uno de mascota. Mide aproximadamente 12cm"
+
+}
+]
