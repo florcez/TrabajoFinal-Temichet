@@ -460,8 +460,6 @@ option{
         height: 270px;
 
         border-radius: 30px;
-
-        margin: 15px;
     }
 
     background-color: var(--rosaClaro);
@@ -469,6 +467,7 @@ option{
     border-radius: 30px;
 
     border: 2px var(--rosaOscuro) solid;
+    padding: 15px;
 }
 
 
