@@ -1,7 +1,3 @@
-//FALTA:
-//   Hacer estilo de los botones
-
-
 import {productos_lista, GuardarStorage, ObtenerStorage} from "./productos.js"
 
 let productos = ObtenerStorage(productos_lista)
